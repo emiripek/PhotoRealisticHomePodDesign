@@ -11,7 +11,9 @@ import SwiftUI
 struct PhotoRealisticHomePodDesignApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomePodTopView()
+                .frame(width: 400, height: 400)
+                .padding(50)
         }
     }
 }
